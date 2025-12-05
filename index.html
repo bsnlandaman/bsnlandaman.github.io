@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>bsnlandaman — Home</title>
+  <meta name="description" content="Home — bsnlandaman (Under Maintenance)" />
+  <style>
+    :root {
+      --bg-1: #071029;
+      --bg-2: #071726;
+      --card: rgba(255,255,255,0.02);
+      --accent: #7dd3fc;
+      --muted: #94a3b8;
+      --text: #e6eef8;
+    }
+    html,body { height:100%; margin:0; font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; background: linear-gradient(180deg,var(--bg-1),var(--bg-2)); color:var(--text); }
+    .wrap { min-height:100vh; display:flex; align-items:center; justify-content:center; padding:28px; }
+    .card { width:100%; max-width:820px; background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01)); border:1px solid rgba(125,211,252,0.06); padding:40px; border-radius:12px; box-shadow: 0 8px 36px rgba(2,6,23,0.6); }
+    h1 { margin:0 0 10px 0; font-size:28px; letter-spacing:-0.3px; }
+    p.lead { margin:0 0 18px 0; color:var(--muted); font-size:15px; }
+    .status { display:inline-block; margin-top:6px; padding:8px 14px; background: rgba(125,211,252,0.08); color:var(--accent); border-radius:999px; font-weight:700; font-size:14px; }
+    .footer { margin-top:20px; color:var(--muted); font-size:13px; }
+    .meta { margin-top:14px; color:var(--muted); font-size:13px; display:flex; gap:12px; flex-wrap:wrap; }
+    a { color:var(--accent); text-decoration:none; }
+    @media (max-width:520px) {
+      .card { padding:20px; }
+      h1 { font-size:22px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <article class="card" role="main">
+      <h1>Welcome to bsnlandaman</h1>
+      <p class="lead">Hi — this is the home landing page. Thanks for visiting.</p>
+
+      <div>
+        <span class="status">Under Maintenance</span>
+      </div>
+
+      <p class="footer">We're currently making improvements. Check back soon — or visit my GitHub profile for contact details.</p>
+
+      <div class="meta" aria-hidden="false">
+        <span>Last updated: <strong id="updated">2025-12-05</strong></span>
+        <span><a href="https://github.com/bsnlandaman" target="_blank" rel="noopener">GitHub profile</a></span>
+      </div>
+    </article>
+  </main>
+</body>
+</html>
